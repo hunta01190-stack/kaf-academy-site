@@ -1,6 +1,5 @@
 import HeroSlider from "./HeroSlider";
 import slides from "./slides";
-import trialConfig from "./trialConfig";
 
 const programs = [
   {
@@ -34,8 +33,8 @@ const faqs = [
     "Yes. Rental equipment is available when needed. However, students who plan to continue lessons are encouraged to have their own skates and protective gear for proper fit, comfort, and consistency.",
   ],
   [
-    "Do you offer trial classes?",
-    `Yes. Trial classes run ${trialConfig.scheduleText.replace(" · ", ", ").replace(/^Every/, "every")}, with up to ${trialConfig.maxStudents} students. The trial is $${trialConfig.price} with rental gear, or $${trialConfig.priceWithOwnGear} if your child has their own skates and protective gear. You can cancel for a full refund up to ${trialConfig.refundDaysBefore} days before class, and if you enroll in regular classes afterward, you get $${trialConfig.enrollmentCredit} off your first month.`,
+    "How do I sign up?",
+    "Call or text us at 470-915-0702, or email contact@kafinline.com. We will ask about your child's age and experience, recommend the right class, and set up your first lesson.",
   ],
   [
     "What happens if it rains?",
@@ -100,8 +99,8 @@ export default function Home() {
             <a className="pill" href="#faq">FAQ</a>
           </nav>
 
-          <a className="pill pill--dark" href="/trial">
-            Book a Trial
+          <a className="pill pill--dark" href="#contact">
+            Contact Us
           </a>
         </div>
       </header>
@@ -125,8 +124,8 @@ export default function Home() {
             </p>
 
             <div className="hero__actions">
-              <a className="btn" href="/trial">
-                Book a trial class →
+              <a className="btn" href="#contact">
+                Sign up for lessons →
               </a>
               <span className="hero__ko" lang="ko">
                 한국어 수업 OK
@@ -241,7 +240,7 @@ export default function Home() {
                 <span className="card__tag">{item.tag}</span>
                 <h3>{item.title}</h3>
                 <p>{item.text}</p>
-                <a href="/trial">Book a trial class →</a>
+                <a href="#contact">Ask about this class →</a>
               </article>
             ))}
           </div>
@@ -334,16 +333,14 @@ export default function Home() {
               One challenge at a time.
             </h2>
             <p>
-              Trial classes: {trialConfig.scheduleText}. ${trialConfig.price}{" "}
-              (${trialConfig.priceWithOwnGear} with your own gear), and $
-              {trialConfig.enrollmentCredit} off your first month when you
-              enroll. Questions? Contact us in Korean or English.
+              Call or text us to sign up or ask a question. We will help you
+              find the right class for your child — in Korean or English.
             </p>
           </div>
 
           <div className="cta__actions">
-            <a className="btn btn--light" href="/trial">
-              Book a trial class →
+            <a className="btn btn--light" href="tel:+14709150702">
+              Call or text 470-915-0702
             </a>
             <a className="cta__email" href="mailto:contact@kafinline.com">
               contact@kafinline.com

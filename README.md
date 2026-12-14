@@ -3,8 +3,7 @@
 Next.js site for KAF Academy — kids inline skating lessons in Suwanee, Johns Creek, and Alpharetta, GA.
 
 - `/` — one-page site (programs, schedule, locations, FAQ)
-- `/trial` — trial class booking (Supabase)
-- `/api/trial-email` — sends booking confirmation emails to the parent and to KAF (SMTP)
+- `/trial` — redirects to the contact section (trial classes are no longer offered)
 
 ## Run locally
 
@@ -12,11 +11,10 @@ Requires Node.js 20+.
 
 ```bash
 npm install
-cp .env.example .env.local   # fill in Supabase and SMTP values
 npm run dev
 ```
 
-Open http://localhost:3000. Without the Supabase values, the home page works but `/trial` cannot load classes.
+Open http://localhost:3000. The site does not need any environment variables to run.
 
 ## Build for production
 
