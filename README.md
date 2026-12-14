@@ -1,18 +1,20 @@
-# KAF Academy Website — Phase 1
+# KAF Academy Website
 
-A responsive one-page Next.js website using the approved KAF Academy logo colors and current business information.
+Next.js site for KAF Academy — kids inline skating lessons in Suwanee, Johns Creek, and Alpharetta, GA.
+
+- `/` — one-page site (programs, schedule, locations, FAQ)
+- `/trial` — redirects to the contact section (trial classes are no longer offered)
 
 ## Run locally
 
-1. Install Node.js 20 or newer.
-2. In this folder run:
+Requires Node.js 20+.
 
 ```bash
 npm install
 npm run dev
 ```
 
-3. Open http://localhost:3000
+Open http://localhost:3000. The site does not need any environment variables to run.
 
 ## Build for production
 
@@ -21,10 +23,8 @@ npm run build
 npm start
 ```
 
-## Replace before launch
+## Images
 
-- `public/kaf-logo.png`: replace with a professionally redrawn SVG logo when available.
-- Contact email and booking link in `app/page.tsx`.
-- Exact class location and schedule.
-- Add real class photography and parental consent-compliant gallery images.
-- Add a real form handler before collecting visitor information.
+- `public/kaf-logo.png` — 512px logo (replace with an SVG when available)
+- `public/Images/hero.jpg` — hero photo, compressed. Keep new photos under ~500 KB.
+- Hero slider photos are listed in `app/slides.js`. Add a photo to `public/Images/` and one line there; with two or more photos the slider rotates automatically.

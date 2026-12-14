@@ -8,11 +8,8 @@
     "start": "next start"
   },
   "dependencies": {
-    "@supabase/ssr": "^0.12.5",
-    "@supabase/supabase-js": "^2.114.0",
-    "next": "latest",
-    "nodemailer": "^10.0.0",
-    "react": "latest",
-    "react-dom": "latest"
+    "next": "16.2.12",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
   }
 }
